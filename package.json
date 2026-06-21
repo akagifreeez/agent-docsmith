@@ -1,0 +1,22 @@
+{
+  "name": "agent-docsmith",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal documentation agent built on the Claude Agent SDK: natural-language requests -> file edits with live unified diffs, plus a custom in-process MCP tool (Markdown -> HTML).",
+  "scripts": {
+    "start": "tsx src/agent.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.185",
+    "diff": "^9.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/diff": "^7.0.2",
+    "@types/node": "^26.0.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
