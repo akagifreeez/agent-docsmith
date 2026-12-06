@@ -6,6 +6,7 @@
   "description": "Minimal documentation agent built on the Claude Agent SDK: natural-language requests -> file edits with live unified diffs, plus a custom in-process MCP tool (Markdown -> HTML).",
   "scripts": {
     "start": "tsx src/agent.ts",
+    "demo": "node scripts/reset.mjs && npm start",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
